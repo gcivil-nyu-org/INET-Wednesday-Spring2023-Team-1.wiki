@@ -5,10 +5,11 @@
 ## Account Creation and Profile Management - User
 Users can create an account by providing a username and password. They can reset their account if they forget their password. In the profile, users can upload a profile picture, or choose a provided picture. They can add other optional information, such as gender and age. Users can update their profiles whenever they want.
 
-* As a user I want to be able to edit my account so that I can keep my information accurate
-* As a user I want to be able to answer specific questions to accurately identify my music tastes so that I can connect more efficiently with other users
-* As a typical NYUBeatBuddies user I want to be able to create a user profile that shows my music tastes and interest so that I can connect with people who have similar music interests and tastes
-* As a user I want to be able to display if I am interested or going to upcoming local concerts
+* As a user I want to be able to edit my account so that I can keep my information accurate.
+* As a user I want to be able to answer specific questions to accurately identify my music tastes so that I can connect more efficiently with other users.
+* As a typical NYUBeatBuddies user I want to be able to create a user profile that shows my music tastes and interest so that I can connect with people who have similar music interests and tastes.
+* As user, I want to be able to reset my password so that I can still access my account in the event that I forget my password.
+* As a user I want to be able to display if I am interested or going to upcoming local concerts.
 
 
 ## View, Like, and Dislike Other User Profiles - User
