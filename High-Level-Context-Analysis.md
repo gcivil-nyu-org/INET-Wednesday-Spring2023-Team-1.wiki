@@ -1,5 +1,7 @@
 # High Level Context Diagram
-![High Level Context Diagram](<img width="1826" alt="High Level Context Diagram" src="https://user-images.githubusercontent.com/11302869/218879853-4a25d28e-6632-46a7-9002-1ae56c44926f.png">)
+![High Level Context Diagram](
+<img width="1826" alt="High Level Context Diagram" src="https://user-images.githubusercontent.com/11302869/218880105-c8a0333b-ea38-4932-adb8-7ffe98b19ea8.png">)
+
 
 # Epics
 ## Account Creation and Profile Management - User
