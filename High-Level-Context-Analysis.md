@@ -1,8 +1,5 @@
 # High Level Context Diagram
-![High Level Context Diagram](https://user-images.githubusercontent.com/11302869/218880445-4132f3ed-d0c1-4a98-a902-cdbb6970137e.jpg)
-
-
-
+![High Level Context Diagram](https://user-images.githubusercontent.com/11302869/218880667-3e78ab99-8588-4953-b63a-52a00ac24781.jpg)
 
 # Epics
 ## Account Creation and Profile Management - User
