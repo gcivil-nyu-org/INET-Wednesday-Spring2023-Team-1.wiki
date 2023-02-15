@@ -9,7 +9,6 @@ Users can create an account by providing a username and password. They can reset
 * As user, I want to be able to reset my password so that I can still access my account in the event that I forget my password.
 * As I user I want to be able to edit my account so that I can keep my information accurate.
 * As a typical NYUBeatBuddies user I want to be able to create a user profile that shows my music tastes and interest so that I can connect with people who have similar music interests and tastes.
-* As a user I want to be able to answer specific questions to accurately identify my music tastes so that I can connect more efficiently with other users.
 * As a user I want to be able to either upload a profile picture, pick from a list of existing pictures, or use the app without a profile picture.
 * As a user I want to be able to display if I am interested or going to upcoming local concerts on my profile.
 
