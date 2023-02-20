@@ -8,6 +8,8 @@
 ![Chat with Users](https://user-images.githubusercontent.com/11302869/220206080-79324222-420d-4884-97e4-42b181a3ae99.png)
 
 ## View and Search for Local Concerts
+![UML Diagrams - Concerts](https://user-images.githubusercontent.com/85697744/220206851-e510acb9-2071-427d-aa66-0c6d9138ef45.png)
+
 
 ## Deployment Diagram
 
