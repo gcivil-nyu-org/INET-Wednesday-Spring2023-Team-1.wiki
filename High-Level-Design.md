@@ -1,4 +1,8 @@
-## Account Creation and Profile Management
+## Account Creation
+![UML Diagrams - Acct Creation](https://user-images.githubusercontent.com/103974115/220429308-0d1a41c4-2229-420b-8ca5-16f007fec1f6.png)
+
+## Profile Management 
+![UML Diagrams - Profile Mgmt](https://user-images.githubusercontent.com/103974115/220429330-1c2c1b18-e764-4211-9759-0ab9b17a3405.png)
 
 ## View, Like, and Dislike Other User Profiles
 ![UML Diagrams - View, Like,or Dislike Profile](https://user-images.githubusercontent.com/90355030/220206451-7277c043-6aaf-4486-9883-880f7b446dcc.png)
