@@ -17,6 +17,6 @@
 
 
 ## Deployment Diagram
-![diagram](https://user-images.githubusercontent.com/103974115/220743245-055e3955-51b6-4fe7-9b9d-2602d551ce71.png)
+![image](https://user-images.githubusercontent.com/117946081/220774456-4a3afeed-133b-4699-ac02-07f76a511d4f.png)
 
 
