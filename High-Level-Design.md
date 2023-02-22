@@ -16,5 +16,6 @@
 
 
 ## Deployment Diagram
+![diagram](https://user-images.githubusercontent.com/103974115/220743245-055e3955-51b6-4fe7-9b9d-2602d551ce71.png)
 
-![Cloud Architecture](https://user-images.githubusercontent.com/117946081/220206365-23e4b823-fd77-4ba0-9fb3-24290b4efb9b.png)
+
